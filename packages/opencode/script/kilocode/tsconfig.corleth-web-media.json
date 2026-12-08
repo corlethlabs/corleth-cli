@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "types": ["bun"] },
+  "include": [
+    "../../src/markdown.d.ts",
+    "../../src/audio.d.ts",
+    "../../src/tool/websearch.ts",
+    "../../src/tool/webfetch.ts",
+    "../../src/tool/registry.ts",
+    "../../src/kilocode/corleth/image-budget.ts",
+    "../../src/kilocode/corleth/media.ts",
+    "../../test/kilocode/corleth/image-budget.test.ts",
+    "../../test/kilocode/corleth/media.test.ts",
+    "../../test/kilocode/corleth/web-tools.test.ts"
+  ],
+  "exclude": ["../../node_modules", "../../dist"]
+}

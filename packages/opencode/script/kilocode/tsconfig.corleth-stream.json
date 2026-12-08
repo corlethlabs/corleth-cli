@@ -1,0 +1,6 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "types": ["bun"], "skipLibCheck": true },
+  "include": ["../../src/kilocode/session/llm.ts", "../../test/kilocode/corleth/stream-timeout.test.ts"],
+  "exclude": ["../../node_modules", "../../dist"]
+}

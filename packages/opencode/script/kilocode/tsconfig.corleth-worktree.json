@@ -1,0 +1,6 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "types": ["bun"], "skipLibCheck": true },
+  "include": ["../../src/kilocode/worktree-family.ts"],
+  "exclude": ["../../node_modules", "../../dist"]
+}

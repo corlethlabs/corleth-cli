@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "types": ["bun"] },
+  "include": [
+    "../../src/markdown.d.ts",
+    "../../src/kilocode/corleth/index.ts",
+    "../../src/kilocode/corleth/usage.ts",
+    "../../src/kilocode/corleth/context.ts",
+    "../../src/kilocode/corleth/media.ts",
+    "../../src/kilocode/corleth/permissions.ts",
+    "../../src/kilocode/corleth/session-migrations.ts",
+    "../../src/kilocode/corleth/throughput.ts",
+    "../../src/kilocode/skills/builtin.ts",
+    "../../../core/src/kilocode/corleth/sessions.ts"
+  ],
+  "exclude": ["../../node_modules", "../../dist"]
+}

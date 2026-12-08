@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "types": ["bun"] },
+  "include": [
+    "../../src/kilocode/corleth/rejected-turns.ts",
+    "../../src/kilocode/corleth/errors.ts",
+    "../../src/*.d.ts"
+  ]
+}

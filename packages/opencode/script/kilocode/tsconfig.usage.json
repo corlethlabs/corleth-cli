@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "types": ["bun"] },
+  "include": [
+    "../../src/markdown.d.ts",
+    "../../src/kilocode/corleth/usage.ts",
+    "../../src/kilocode/corleth/errors.ts",
+    "../../test/kilocode/corleth/usage.test.ts",
+    "../../../tui/src/kilocode/corleth/dialog-usage.tsx",
+    "../../../tui/test/kilocode/corleth/usage.test.tsx"
+  ],
+  "exclude": ["../../node_modules", "../../dist"]
+}

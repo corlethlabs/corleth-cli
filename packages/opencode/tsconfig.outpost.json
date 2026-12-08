@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "types": ["bun", "node"] },
+  "include": [
+    "src/kilocode/corleth/index.ts",
+    "src/kilocode/corleth/media.ts",
+    "src/kilocode/corleth/usage.ts"
+  ]
+}

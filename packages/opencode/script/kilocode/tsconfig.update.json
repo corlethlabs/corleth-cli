@@ -1,0 +1,9 @@
+{
+  "extends": "@tsconfig/bun/tsconfig.json",
+  "compilerOptions": {
+    "types": ["bun"],
+    "lib": ["ESNext", "dom", "dom.iterable"],
+    "skipLibCheck": true
+  },
+  "include": ["../../src/kilocode/corleth/update.ts", "../../src/kilocode/corleth/release.ts"]
+}

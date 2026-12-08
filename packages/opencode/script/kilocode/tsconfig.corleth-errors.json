@@ -1,0 +1,6 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "types": ["bun"] },
+  "include": ["../../src/kilocode/corleth/errors.ts", "../../src/*.d.ts"],
+  "exclude": ["../../node_modules", "../../dist"]
+}

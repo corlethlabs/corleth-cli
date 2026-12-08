@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.json",
+  "include": [
+    "../../src/index.ts",
+    "../../src/cli/tui/worker.ts",
+    "../../test/kilocode/corleth/**/*.ts",
+    "build-corleth.ts"
+  ],
+  "exclude": ["../../node_modules", "../../dist"]
+}
